@@ -1,0 +1,4 @@
+<response status="success"><result><rules>
+<entry name="demo-wide"><source><member>any</member></source><destination><member>any</member></destination><application><member>any</member></application><action>allow</action></entry>
+<entry name="demo-web"><source><member>trusted</member></source><destination><member>web</member></destination><application><member>web-browsing</member></application><action>allow</action></entry>
+</rules></result></response>
